@@ -23,6 +23,7 @@ Interests
 - Artificial Intelligence & Machine Learning
 
 Currently seeking entry-level software engineering opportunities.
+
 You can contact me at:
 - shaineransford19@gmail.com
 - www.linkedin.com/in/shaine-ransford-59bb46250
