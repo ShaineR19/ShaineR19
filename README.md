@@ -8,17 +8,14 @@ I'm interested in software engineering, distributed systems,
 data analytics, and developing software that solves real-world problems.
 
 Currently Working On
-- Building a collaborative calendar application with real-time editing
+- Building a collaborative calendar application. A real-time collaborative scheduling application designed to allow
+multiple users to edit, share, and print calendars.
 
 Technical Skills:
 - Languages: Python, SQL, JavaScript
 - Frameworks: Streamlit
 - Data & Analytics: Pandas, NumPy, Polars, Seaborn
 - Tools: Git, GitHub, Linux, VS Code, SQLite
-
-Collaborative Calendar
-- A real-time collaborative scheduling application designed to allow
-multiple users to edit, share, and print calendars.
 
 Interests
 - Backend Engineering
