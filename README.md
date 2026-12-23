@@ -1,5 +1,5 @@
 --------------------------------------
-Shaine Ransford 
+Shaine Ransford - Currently seeking entry-level software engineering opportunities.
 
 Computer Science senior and U.S. Army Veteran with four years
 of experience operating and maintaining Patriot air defense systems.
@@ -21,8 +21,6 @@ Interests
 - Backend Engineering
 - Distributed Systems
 - Artificial Intelligence & Machine Learning
-
-Currently seeking entry-level software engineering opportunities.
 
 You can contact me at:
 - shaineransford19@gmail.com
